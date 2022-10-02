@@ -1,0 +1,24 @@
+# Fascism vs. fascism
+Fascism, used with capitalization "Fascism" refers to the particular self-named historical political movement under Benito Mussolini in 1930s Italy. It is also used like "Fascist" to identify adherents to this historical movement, past or present.
+
+Alternately "fascism" without capitalization or "fascist" to identify a person or idea refers to the more general form of politics also including 1930s-1940s German Nazi movement. This usage might also be used to including other past or present politics that share key characteristics or facets with the primary example of Fascism. The label "fascist" might indicate affinity with or formal resemblance to fascism in a broad sense.
+
+# What is fascism?
+Fascism is a particular kind of politics dominated by a few key factors which coexist with but prevail over some marginally compatible or similar politics. Political scientists have struggled in the past to provide a clear definition based on the attributes of fascism because movements we would include intuitively in this circle rarely display exactly the same attributes of all the others we would include. This trickiness actually becomes an important part of our understanding.
+
+## Minority rule
+Fascism is always fomented by and in pursuit of private minority interests. It seeks assent, but not consent, from a majority, in order to leverage state power in favor of minority interests. Despite seeming contradictions in fascist propaganda declaring majority interest, fascists and their communication style always betrays the truth that fascism is not compatible with rule by majority consent. Appeals to majority are _aspirational_, not _actual_. Even if fascists are able to effect policy with majority consent or assent, this will be immediately used as leverage to increase the fascists' influence over democratic machinery so that they can eventually dispense with the inconvenience of convincing ambivalent supporters.
+
+## Idealism
+This is a collection of ideas around an aspirational vision. Jason Stanley, author of [How Fascism Works](http://www.randomhousebooks.com/books/586030/) explain this as "Mythic past." The idealism is an alluring construct designed to connect a person's identity with the power of a great leader promising a feeling of moral responsibility towards and belonging with a group through assent to empower the leader. It is important to note that the particular ideas or ideals or mythic past are merely tools used by fascists to secure loyalty and power through the psychological dominance of idolatry. Idols, ideas, projects, goals are all subordinate to the cult of the great leader who will often mutate the idealism of the movement in order to curry favor from ambivalent forces when it is opportunistic to do so. Ideals are used as distractions to subvert individual moral judgement, and serves as a key ingredient in fascist propaganda. Look for promises of a new moral identity in exchange for turning against something less familiar.
+
+## Propaganda
+This is persuasive messaging, but in particular fashion to polarize people and obscure any rational middle ground of shared interests. This style of propaganda is psychological manipulation to introduce a moral conflict, convince the audience to internalize the conflict, polarize against each other, and disrupt any attempt to reconcile the conflicts rationally. Appeals to anger, outrage, and danger are instrumental because they lead to the excuse of understanding other perspectives. Suggestions or even explicit declarations that only violence will be able to resolve the conflict lend power and loyalty to the great leader. Once moral excuses become acceptable, propaganda serves the purpose of expanding the scope of those excuses. 
+
+The use of propaganda is also a means through which fascists attempt to put words in others' mouths, claiming support and assent which ambivalents will eventually give if they can be tricked into thinking their peers have already chosen sides. For this reason, fascist propaganda cannot be safely ignored but must always be answered.
+
+Disinformation, intended to frustrate rational evaluation of fascist propaganda might also be considered propaganda itself. Noise/spam and bots can make public forums toxic and drive away rational collaborators. Counterfactual noise can be used to overwhelm "helpers" in the community who attempt to combat trolling directly. 
+
+* [George Orwell's "What is Fascism?", TIKhistory, ~8min ](https://youtu.be/05FFux4uPd8)
+* [FASCISM: An In-Depth Explanation, Ryan Chapman, ~45min](https://youtu.be/1T_98uT1IZs)
+* [How Fascism Works: The Politics of Us and Them, Jason Stanley, Book, Random House 2018](http://www.randomhousebooks.com/books/586030/)
