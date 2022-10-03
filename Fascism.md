@@ -6,6 +6,8 @@ Alternately "fascism" without capitalization or "fascist" to identify a person o
 # What is fascism?
 Fascism is a particular kind of politics dominated by a few key factors which coexist with but prevail over some marginally compatible or similar politics. Political scientists have struggled in the past to provide a clear definition based on the attributes of fascism because movements we would include intuitively in this circle rarely display exactly the same attributes of all the others we would include. This trickiness actually becomes an important part of our understanding.
 
+# How to recognize fascism in the wild
+
 ## Minority rule
 Fascism is always fomented by and in pursuit of private minority interests. It seeks assent, but not consent, from a majority, in order to leverage state power in favor of minority interests. Despite seeming contradictions in fascist propaganda declaring majority interest, fascists and their communication style always betrays the truth that fascism is not compatible with rule by majority consent. Appeals to majority are _aspirational_, not _actual_. Even if fascists are able to effect policy with majority consent or assent, this will be immediately used as leverage to increase the fascists' influence over democratic machinery so that they can eventually dispense with the inconvenience of convincing ambivalent supporters.
 
