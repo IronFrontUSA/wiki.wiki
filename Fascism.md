@@ -36,7 +36,7 @@ Principally, the idea one is a victim, to fascists, is a pretext for mixing the 
 ## Law and order
 Law here has a special meaning: the will of the leader, as detailed in the propaganda and especially the big lie. Order means the infallibility of the leader, propaganda, and the nationalist ideology. This is purposefully conflated with the kind of law and order sought by Liberalism, denoted by rule of law, and consistent application of the morality of the political majority. This facet allows fascists to position challenges to the hierarchy or big lie as individual moral failures. The law, plainly stated, from fascism, is the force which sustains the hierarchy, and the order is the unchallenged operation of the hierarchy and the system of exploitation it enables.
 
-## Explotation
+## Exploitation
 Fascism is not an effective problem solving apparatus, so it is unprepared to facilitate societal responses to challenges such as global pandemic or natural disaster. Fascism survives periods of misfortune by exploiting pariah classes and paying the spoils to superior rungs of the hierarchy so that those who have privilege under the hierarchy are kept in suspense of psychological loss aversion. It is the threat avoidance upon those just above the margin of privilege which sustains the fascist hierarchy. Those protecting their own survival are the ones who resort to violence in order to preserve their position in the hierarchy, afraid to admit they are just like the exploited pariah and without reliable protection.
 
 ## Violence
