@@ -1,7 +1,7 @@
-#Posting Flyers
+# Posting Flyers
 Iron Front is conducting flyer drives to post/hand out flyers across the country on determined dates. Posting flyers function both as a show of force and as a recruitment tool. It’s also a good starting poijt to get involved. Flyers should contain either urls or QR codes.
 
-#Where to Post
+# Where to Post
 -auto repair shops
 -banks and credit unions
 -beauty parlors
@@ -31,10 +31,10 @@ Iron Front is conducting flyer drives to post/hand out flyers across the country
 -utility poles
 -vending machines
 
-#How to Post
+# How to Post
 Plan ahead and prepare your flyers for waterproofing ahead of time. Waterproofing can be done with lamination or by applying a waterproof coating. Clear polyurethane coating, acrylic spray, lacquer spray, and even nail polish can be applied to give your flyers a waterproof coating.
 
-##To apply a spray coating:
+## To apply a spray coating:
 1) Get some chemical-resistant gloves (protective eyewear recommended).
 2) Set up your flyers on some cardboard/newspaper in a well-ventilated area away from sparks and heat. (If you are not in a well-ventilated area, use a mask as well.)
 3) Shake your spray can before use.
