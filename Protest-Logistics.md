@@ -4,7 +4,29 @@ Below is some general information for organizing a safe and effective protest or
 ## Operational Security (OPSEC)
 
 ### Before the Protest
+Wear sensible clothing. Black bloc or normie bloc is recommended, depending on the circumstances.
+
+As opposed to “black bloc”, “normie bloc” is a great way to protect your identity while also looking normal. Baggy clothes that cover your tattoos, a colorful bandana over your face, some sunglasses, and a hat work wonders. You can choose colorful themes without revealing your identity, as well! For example, rainbow bandanas can add some fun (& pride colors) while protecting your face and identity.
+
+Turn off location services and biometric access on your phone. Better yet, don't bring your phone if you don't need it!
+
+### During the Protest
 Don't post images of yourself at the protest while you are there! 
+
+Take pictures from your phone's lockscreen if possible
+
+Don't say your comrades' names out loud, especially within earshot of the police or fash.
+
+Wear a face covering at all times to protect your identity.
+
+Keep an eye out for other protesters. For high-risk events, use the buddy system to make sure that everyone has a person watching out for them. Don't lose your buddy.
+
+### After the Protest
+Don't let anyone walk to their car or transit alone. 
+
+Beware fascists taking photos of your license plates. Do not let a fascist watch you get into a car.
+
+If possible and safe to do so, make a quick sweep of the area to make sure no one has left/dropped anything identifying (this is also a good time to pick up litter)
 
 
 ## Tips for Protesting Fascists - Dealing with Cops
