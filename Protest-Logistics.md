@@ -1,5 +1,45 @@
 # Protest Logistics
 
+## Tips for Protesting Fascists - Dealing with Cops
+
+### Don't Talk to the Police
+It is just never ever a good idea to talk to cops. Don't even say "hello."  If a cop tries to talk to you, here is what your vocabulary includes:
+* yes
+* no
+* okay
+* am I being detained?
+* do you have a warrant?
+
+And if you get arrested then you can add to that list "I want a lawyer."
+
+Know your rights. The cops will try to violate your rights whenever possible and will try to convince you that you don't have these rights. But you do. 
+* 1st amendment: right to free speech and assembly
+* 4th amendment: no search without a warrant. If they try to search you without a warrant, say "I do not consent to this search"
+* 5th amendment: no self-incrimination
+
+### Police Tactics - Kettling
+Kettling is a form of crowd control used by police during protests. In kettling, the police block off routes of egress from a protest, shutting everyone in. 
+* If you see police forming a barricade around a protest, either with their bodies or with cars/by blocking roads and other exits, make sure everyone around you knows what’s going on. Don't panic.
+* If police use this tactic to create the impression that everyone in the kettle is under arrest know that this is ILLEGAL AND UNTRUE. Your rights do not change.
+* The most important thing is to remain calm. Help to ensure your comrades’ safety and wait it out. There are strategies to combat kettling, but unless the situation escalates, patience is usually the best course.
+* Keep an eye and ear open for specific physical boundaries drawn by police. Don’t get arrested for stupid reasons like “we told you that you can’t cross this line on the sidewalk” etc.
+
+## Tips for Protesting Fascists - Dealing with Fascists who Aren't Cops
+
+Step 1 in protesting fascists is NEVER confront fascists alone unless you know what you're doing. Some fascists are total wimps, and some are violent, dangerous individuals who will not hesitate to hurt you and your family and friends. Unless you know exactly who you are up against, you never know which type of fascist you are going to encounter. Bring friends. 
+
+### Identifying Fash
+If you have a local fascist group and are able to compile a lookbook, _confidentially_ circulate photos of known fascists among your core group of protesters. 
+
+Know if your fascists have a uniform. Use it to identify them if possible. For example:
+* Proud boys (and several other fascist groups) wear khakis and solid color shirts
+* neck gaiters with skulls or other fascist symbols are a common fascist uniform
+
+### Fash and Cameras
+Many fascists wear cameras. They do this to record and identify those who counter-protest them so they can harass them later. If you are going up against fash, go under the assumption that you will be recorded. Cover your face and avoid having any identifying clothing or tattoos visible. Wear black bloc or normie bloc (see the sections above for a description of both). Wear a hat and sunglasses if it is bright enough outside to do so without obscuring your vision.
+
+See the section on operational security (OPSEC) for more details on protecting your identity from fascists.
+
 ## Protest Infrastructure
 
 ### Legal Observers
