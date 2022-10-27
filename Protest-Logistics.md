@@ -1,4 +1,11 @@
 # Protest Logistics
+Below is some general information for organizing a safe and effective protest or counter-action against fascists. This is not legal advice, please do your own research, etc etc etc. We do not advocate for violence ever.
+
+## Operational Security (OPSEC)
+
+### Before the Protest
+Don't post images of yourself at the protest while you are there! 
+
 
 ## Tips for Protesting Fascists - Dealing with Cops
 
