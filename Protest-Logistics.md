@@ -6,7 +6,9 @@ Below is some general information for organizing a safe and effective protest or
 ### Before the Protest
 Wear sensible clothing. Black bloc or normie bloc is recommended, depending on the circumstances.
 
-As opposed to “black bloc”, “normie bloc” is a great way to protect your identity while also looking normal. Baggy clothes that cover your tattoos, a colorful bandana over your face, some sunglasses, and a hat work wonders. You can choose colorful themes without revealing your identity, as well! For example, rainbow bandanas can add some fun (& pride colors) while protecting your face and identity.
+Black bloc means wearing all black clothing to present a united front against the opposition. It can also help to make members of your group less individually identifiable, help members to identify each other, and instill a sense of unity. This tactic was used to great effect in the protests in Hong Kong in 2019-2020. It's important to note that although wearing black bloc will make it hard to distinguish between your group members, it will make you visually distinct from the general public. For this reason, black bloc may not be optimal if you want to be able to fade away into the background easily in case of emergency/police presence/etc. If that is a tool you want in your toolbox, either bring something to wear over your black bloc or choose normie bloc instead (see below).
+
+“Normie bloc” is another way to protect your identity while blending in to the general public. Baggy clothes that cover your tattoos, a colorful bandana over your face, some sunglasses, and a hat work wonders. You can choose colorful themes without revealing your identity, as well! For example, rainbow bandanas can add some fun (& pride colors) while protecting your face and identity. Just don't wear anything distinctive that you might be photographed in during your daily life outside of protests.
 
 Turn off location services and biometric access on your phone. Better yet, don't bring your phone if you don't need it!
 
