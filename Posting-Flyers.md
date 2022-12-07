@@ -1,5 +1,5 @@
 # Posting Flyers
-Iron Front is conducting flyer drives to post/hand out flyers across the country on determined dates. Posting flyers function both as a show of force and as a recruitment tool. It’s also a good starting poijt to get involved. Flyers should contain either urls or QR codes.
+Iron Front is conducting flyer drives to post/hand out flyers across the country on determined dates. Posting flyers function both as a show of force and as a recruitment tool. It’s also a good starting poijt to get involved. Flyers should contain either urls or QR codes. Make sure urls or QR codes have not expired.
 
 # Where to Post
 -auto repair shops
