@@ -3,32 +3,59 @@ Iron Front is conducting flyer drives to post/hand out flyers across the country
 
 # Where to Post
 -auto repair shops
+
 -banks and credit unions
+
 -beauty parlors
+
 -bus stops
+
 -churches
+
 -coffee shops
+
 -college campuses
+
 -community centers
+
 -convenience stores
+
 -convention and visitor bureaus
+
 -elevators
+
 -fitness centers
+
 -hardware stores
+
 -ice cream stands
+
 -laundromats
+
 -libraries
+
 -malls
+
 -parks
+
 -post offices
+
 -public restrooms
+
 -reception and check-out areas
+
 -restaurants
+
 -stores with community bulletin boards
+
 -subways and train stations
+
 -supermarkets
+
 -town halls
+
 -utility poles
+
 -vending machines
 
 # How to Post
