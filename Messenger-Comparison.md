@@ -1,9 +1,14 @@
-Apple iMessage: 
+Apple iMessage:
 *Message content limited.
+
 *Subpoena: Can render basic subscriber information.
+
 *18 USC §2703(d): Can render 25 days of iMessage lookups and from a targer number.
+
 *Pen Register: no capability.
+
 *Search Warrant: Can render backups of a target device; if target uses iCloud backup, the encryption keys should also be provided with content return can also acquire iMessages from iCloud returns if target has enabled Messages in iCloud.
+
 Line:
 *Message content limited.
 *Suspect’s and/or victim’s registered information (profile image, display  name, email address, phone number, LINE ID, date of registration, etc.)
