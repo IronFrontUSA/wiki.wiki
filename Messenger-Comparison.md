@@ -1,4 +1,4 @@
-Apple iMessage:
+## Apple iMessage:
 
 *Message content limited.
 
@@ -10,7 +10,7 @@ Apple iMessage:
 
 *Search Warrant: Can render backups of a target device; if target uses iCloud backup, the encryption keys should also be provided with content return can also acquire iMessages from iCloud returns if target has enabled Messages in iCloud.
 
-Line:
+## Line:
 
 *Message content limited.
 
@@ -20,7 +20,7 @@ Line:
 
 *Maximum of seven days worth of specified users’ text chats (Only when  E2EE has not been elected and applied and only when receiving an  effective warrant; however, video, picture, files, location, phone call  audio and other such data will not be disclosed).
 
-Signal:
+## Signal:
 
 *No message content.
 
@@ -28,13 +28,13 @@ Signal:
 
 *Last date of a user’s connectivity to the service.
 
-Telegram:
+## Telegram:
 
 *No message content.
 
 *No contact information provided for law enforcement to pursue a court order. As per Telegram’s privacy statement, for confirmed terrorist investigations, Telegram may disclose IP and phone number to relevant authorities.
 
-Threema:
+## Threema:
 
 *No message content.
 
@@ -46,7 +46,7 @@ Threema:
 
 *Date (no time) of Threema ID creation. Date (no time) of last login.
 
-Viber:
+## Viber:
 
 *No message content.
 
@@ -54,7 +54,7 @@ Viber:
 
 *Message history: time, date, source number, and destination number.
 
-WeChat:
+## WeChat:
 
 *No message content.
 
@@ -62,7 +62,7 @@ WeChat:
 
 *For non-China accounts, they can provide basic information (name, phone number, email, IP address), which is retained for as long as the account is active.
 
-WhatsApp:
+## WhatsApp:
 
 *Message content limited.
 
@@ -76,7 +76,7 @@ WhatsApp:
 
 *If target is using an iPhone and iCloud backups enabled, iCloud returns may contain WhatsApp data, to include message content.
 
-Wickr:
+## Wickr:
 
 *No message content.
 
