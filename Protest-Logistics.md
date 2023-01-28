@@ -12,7 +12,7 @@ Black bloc means wearing all black clothing to present a united front against th
 
 Turn off location services and biometric access on your phone. Better yet, don't bring your phone if you don't need it!
 
-
+-
 
 Checklists
 
@@ -48,7 +48,7 @@ What to wear/bring:
 
 -shields with handles
 
-
+-
 
 Additional considerations:
 
@@ -58,7 +58,7 @@ Additional considerations:
 
 -signs written in sharpie can smear, so spray with sealant
 
-
+-
 
 Do NOT bring:
 
