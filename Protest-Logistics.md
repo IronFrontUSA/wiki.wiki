@@ -12,6 +12,35 @@ Black bloc means wearing all black clothing to present a united front against th
 
 Turn off location services and biometric access on your phone. Better yet, don't bring your phone if you don't need it!
 
+Checklists
+What to wear/bring:
+-nondescript, solid color, layered clothing (such as plain black clothing); cover identifying tattoos
+-sunglasses/(ballistic) goggles
+-mask/face bandana
+-hat, hair tie
+-heat resistant gloves (to chuck back hot tear gas canisters)
+-water (for drinking and tear gas, do NOT use anything but water for clearing out tear gas)
+-animal-based milk (for pepper spray, plant-based milks do not work)
+-day's supply of medications with pharmacy prescription for controlled substances
+-snacks
+-cash
+-washcloth
+-ear plugs
+-bandages and first aid supplies
+-protest signs
+-shields with handles
+
+Additional:
+-have a plan of who to call in case of arrest, plan in case you have dependents/animals that need care in your absence
+-have emergency contacts written down
+-signs written in sharpie can smear, so spray with sealant
+
+Do NOT bring:
+-cell phone without first turning off face/touch ID, going on airplane mode, and disabling data; some advise to not bring your phone at all, burners are okay
+-jewelry
+-contact lenses
+-contraband/anything you don't want to be arrested with
+
 ### During the Protest
 Don't post images of yourself at the protest while you are there! 
 
