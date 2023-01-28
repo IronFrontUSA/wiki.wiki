@@ -12,6 +12,8 @@ Black bloc means wearing all black clothing to present a united front against th
 
 Turn off location services and biometric access on your phone. Better yet, don't bring your phone if you don't need it!
 
+
+
 Checklists
 
 What to wear/bring:
@@ -46,6 +48,8 @@ What to wear/bring:
 
 -shields with handles
 
+
+
 Additional considerations:
 
 -have a plan of who to call in case of arrest, plan in case you have dependents/animals that need care in your absence
@@ -53,6 +57,7 @@ Additional considerations:
 -have emergency contacts written down
 
 -signs written in sharpie can smear, so spray with sealant
+
 
 
 Do NOT bring:
@@ -64,6 +69,8 @@ Do NOT bring:
 -contact lenses
 
 -contraband/anything you don't want to be arrested with
+
+
 
 ### During the Protest
 Don't post images of yourself at the protest while you are there! 
