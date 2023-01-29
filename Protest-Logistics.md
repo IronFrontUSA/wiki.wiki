@@ -30,7 +30,7 @@ What to wear/bring:
 
 -water (for drinking and tear gas, do NOT use anything but water for clearing out tear gas)
 
--animal-based milk (for pepper spray, plant-based milks do not work)
+-animal-based milk (for pepper spray, plant-based milks do not work); some recommend not using milk but diluted baby shampoo, read up on solutions
 
 -day's supply of medications with pharmacy prescription for controlled substances
 
