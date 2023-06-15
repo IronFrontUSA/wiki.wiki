@@ -1,5 +1,5 @@
 # Posting Flyers
-Iron Front is conducting flyer drives to post/hand out flyers across the country on determined dates. Posting flyers function both as a show of force and as a recruitment tool. It’s also a good starting poijt to get involved. Flyers should contain either urls or QR codes. Make sure urls or QR codes have not expired.
+Iron Front is conducting flyer drives to post/hand out flyers across the country on determined dates. Posting flyers function both as a show of force and as a recruitment tool. It’s also a good starting point to get involved. Flyers should contain either urls or QR codes. Make sure urls or QR codes have not expired. Photos posted on social media should not contain metadata or personably identifiable information. Photos should also obscure/redact street names and identifiable landmarks.
 
 # Where to Post
 -auto repair shops
